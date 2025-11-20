@@ -1,0 +1,8 @@
+{
+    "dataset": "cifar100",
+    "model": "simplecnn",
+    "batch_size": 128,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "augment": true
+}

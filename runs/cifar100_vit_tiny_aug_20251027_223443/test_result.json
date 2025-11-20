@@ -1,0 +1,8 @@
+{
+    "Test_Loss": 2.801,
+    "Test_Acc(%)": 47.46,
+    "Early_Stop_Triggered": true,
+    "Stopped_Epoch": 37,
+    "Patience": 10,
+    "No_Improve_Count": 10
+}

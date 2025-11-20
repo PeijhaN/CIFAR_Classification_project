@@ -1,0 +1,12 @@
+Dataset,Model,Augment,Epochs,LR,Best_Epoch,Best_Val_Acc(%),Overfit_Gap,Early_Stop,Stopped_Epoch,Patience,Effective_Epochs,Total_Time(min),Test_Acc(%),Test_Loss,Log_Dir
+CIFAR10,resnet18,AdvAug,80,0.001,62,88.18,0.52,True,72,10,72,100.44,91.06,0.3358,runs/cifar10_resnet18_advaug_20251027_201912
+CIFAR10,resnet18,Aug,80,0.001,41,89.84,0.98,True,51,10,51,42.04,91.03,0.3485,runs/cifar10_resnet18_aug_20251027_193711
+CIFAR10,simplecnn,AdvAug,50,0.001,36,71.42,0.58,True,46,10,46,28.14,77.36,0.6637,runs/cifar10_simplecnn_advaug_20251028_093235
+CIFAR10,simplecnn,Aug,50,0.001,49,75.92,0.52,False,50,10,50,13.29,80.44,0.5644,runs/cifar10_simplecnn_aug_20251028_093235
+CIFAR10,vit_tiny,AdvAug,150,0.0003,84,76.98,0.76,True,94,10,94,148.22,80.21,0.6506,runs/cifar10_vit_tiny_advaug_20251027_200620
+CIFAR10,vgg11,AdvAug,100,0.0005,81,80.92,1.08,True,91,10,91,59.41,85.38,0.5424,runs/cifar10_vgg11_advaug_20251028_061205
+CIFAR100,resnet18,Aug,80,0.001,29,62.24,0.74,True,39,10,39,53.63,64.61,1.9687,runs/cifar100_resnet18_aug_20251027_220908
+CIFAR100,simplecnn,Aug,50,0.001,50,42.0,0.0,False,50,10,50,13.21,45.9,2.0327,runs/cifar100_simplecnn_aug_20251028_094547
+CIFAR100,simplecnn,Basic,50,0.001,21,43.04,2.34,True,31,10,31,3.58,42.95,2.546,runs/cifar100_simplecnn_aug_20251028_095900
+CIFAR100,vit_tiny,Aug,150,0.0003,27,46.22,1.42,True,37,10,37,44.23,47.46,2.801,runs/cifar100_vit_tiny_aug_20251027_223443
+CIFAR100,vgg11,Aug,100,0.0005,58,49.26,0.66,True,68,10,68,22.7,53.54,2.3274,runs/cifar100_vgg11_aug_20251028_061205
